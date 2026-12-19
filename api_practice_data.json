@@ -1,0 +1,2463 @@
+{
+  "meta": {
+    "title": "API and JSON Practice Dataset",
+    "version": "1.0",
+    "description": "Fictional data for Python requests, JSON parsing, filtering, sorting, CRUD, and API practice."
+  },
+  "users": [
+    {
+      "id": 1,
+      "name": "Vihaan Sharma",
+      "email": "user1@example.com",
+      "age": 35,
+      "city": "Delhi",
+      "isActive": true,
+      "joinedAt": "2024-05-22"
+    },
+    {
+      "id": 2,
+      "name": "Vihaan Deshmukh",
+      "email": "user2@example.com",
+      "age": 23,
+      "city": "Ahmedabad",
+      "isActive": false,
+      "joinedAt": "2024-02-02"
+    },
+    {
+      "id": 3,
+      "name": "Aarav Patel",
+      "email": "user3@example.com",
+      "age": 31,
+      "city": "Delhi",
+      "isActive": true,
+      "joinedAt": "2025-07-28"
+    },
+    {
+      "id": 4,
+      "name": "Reyansh Deshmukh",
+      "email": "user4@example.com",
+      "age": 44,
+      "city": "Delhi",
+      "isActive": false,
+      "joinedAt": "2025-08-26"
+    },
+    {
+      "id": 5,
+      "name": "Krishna Sharma",
+      "email": "user5@example.com",
+      "age": 28,
+      "city": "Chennai",
+      "isActive": true,
+      "joinedAt": "2024-10-11"
+    },
+    {
+      "id": 6,
+      "name": "Arjun Kumar",
+      "email": "user6@example.com",
+      "age": 39,
+      "city": "Pune",
+      "isActive": true,
+      "joinedAt": "2025-01-24"
+    },
+    {
+      "id": 7,
+      "name": "Vihaan Joshi",
+      "email": "user7@example.com",
+      "age": 40,
+      "city": "Ahmedabad",
+      "isActive": true,
+      "joinedAt": "2026-04-06"
+    },
+    {
+      "id": 8,
+      "name": "Vivaan Shah",
+      "email": "user8@example.com",
+      "age": 52,
+      "city": "Pune",
+      "isActive": false,
+      "joinedAt": "2024-03-21"
+    },
+    {
+      "id": 9,
+      "name": "Riya Gupta",
+      "email": "user9@example.com",
+      "age": 41,
+      "city": "Ahmedabad",
+      "isActive": true,
+      "joinedAt": "2025-12-22"
+    },
+    {
+      "id": 10,
+      "name": "Aditya Sharma",
+      "email": "user10@example.com",
+      "age": 32,
+      "city": "Bengaluru",
+      "isActive": true,
+      "joinedAt": "2026-05-25"
+    },
+    {
+      "id": 11,
+      "name": "Ayaan Patel",
+      "email": "user11@example.com",
+      "age": 42,
+      "city": "Bengaluru",
+      "isActive": false,
+      "joinedAt": "2025-10-12"
+    },
+    {
+      "id": 12,
+      "name": "Diya Singh",
+      "email": "user12@example.com",
+      "age": 41,
+      "city": "Hyderabad",
+      "isActive": true,
+      "joinedAt": "2025-11-17"
+    },
+    {
+      "id": 13,
+      "name": "Krishna Patel",
+      "email": "user13@example.com",
+      "age": 28,
+      "city": "Kolkata",
+      "isActive": true,
+      "joinedAt": "2024-06-16"
+    },
+    {
+      "id": 14,
+      "name": "Pari Verma",
+      "email": "user14@example.com",
+      "age": 35,
+      "city": "Kolkata",
+      "isActive": true,
+      "joinedAt": "2025-12-02"
+    },
+    {
+      "id": 15,
+      "name": "Ananya Sharma",
+      "email": "user15@example.com",
+      "age": 32,
+      "city": "Nashik",
+      "isActive": true,
+      "joinedAt": "2025-02-14"
+    },
+    {
+      "id": 16,
+      "name": "Krishna Patel",
+      "email": "user16@example.com",
+      "age": 31,
+      "city": "Ahmedabad",
+      "isActive": true,
+      "joinedAt": "2024-08-05"
+    },
+    {
+      "id": 17,
+      "name": "Myra Verma",
+      "email": "user17@example.com",
+      "age": 47,
+      "city": "Mumbai",
+      "isActive": true,
+      "joinedAt": "2024-05-22"
+    },
+    {
+      "id": 18,
+      "name": "Ayaan Deshmukh",
+      "email": "user18@example.com",
+      "age": 52,
+      "city": "Bengaluru",
+      "isActive": false,
+      "joinedAt": "2025-08-20"
+    },
+    {
+      "id": 19,
+      "name": "Aadhya Joshi",
+      "email": "user19@example.com",
+      "age": 32,
+      "city": "Mumbai",
+      "isActive": false,
+      "joinedAt": "2024-04-03"
+    },
+    {
+      "id": 20,
+      "name": "Vivaan Patel",
+      "email": "user20@example.com",
+      "age": 27,
+      "city": "Mumbai",
+      "isActive": false,
+      "joinedAt": "2025-09-02"
+    },
+    {
+      "id": 21,
+      "name": "Aditya Verma",
+      "email": "user21@example.com",
+      "age": 42,
+      "city": "Ahmedabad",
+      "isActive": false,
+      "joinedAt": "2025-06-25"
+    },
+    {
+      "id": 22,
+      "name": "Krishna Deshmukh",
+      "email": "user22@example.com",
+      "age": 18,
+      "city": "Pune",
+      "isActive": true,
+      "joinedAt": "2026-02-26"
+    },
+    {
+      "id": 23,
+      "name": "Ananya Patel",
+      "email": "user23@example.com",
+      "age": 36,
+      "city": "Chennai",
+      "isActive": true,
+      "joinedAt": "2025-04-09"
+    },
+    {
+      "id": 24,
+      "name": "Aarav Gupta",
+      "email": "user24@example.com",
+      "age": 50,
+      "city": "Mumbai",
+      "isActive": true,
+      "joinedAt": "2026-06-10"
+    },
+    {
+      "id": 25,
+      "name": "Ishaan Deshmukh",
+      "email": "user25@example.com",
+      "age": 30,
+      "city": "Mumbai",
+      "isActive": true,
+      "joinedAt": "2026-02-19"
+    },
+    {
+      "id": 26,
+      "name": "Sai Deshmukh",
+      "email": "user26@example.com",
+      "age": 51,
+      "city": "Nashik",
+      "isActive": true,
+      "joinedAt": "2025-05-15"
+    },
+    {
+      "id": 27,
+      "name": "Aarav Patel",
+      "email": "user27@example.com",
+      "age": 41,
+      "city": "Bengaluru",
+      "isActive": true,
+      "joinedAt": "2024-02-29"
+    },
+    {
+      "id": 28,
+      "name": "Ayaan Reddy",
+      "email": "user28@example.com",
+      "age": 23,
+      "city": "Pune",
+      "isActive": false,
+      "joinedAt": "2026-04-15"
+    },
+    {
+      "id": 29,
+      "name": "Aditya Deshmukh",
+      "email": "user29@example.com",
+      "age": 26,
+      "city": "Mumbai",
+      "isActive": false,
+      "joinedAt": "2025-07-16"
+    },
+    {
+      "id": 30,
+      "name": "Sai Gupta",
+      "email": "user30@example.com",
+      "age": 51,
+      "city": "Ahmedabad",
+      "isActive": false,
+      "joinedAt": "2024-08-04"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Wireless Mouse",
+      "category": "Electronics",
+      "price": 3494,
+      "stock": 91,
+      "rating": 3.3,
+      "tags": [
+        "premium",
+        "sale"
+      ],
+      "isAvailable": true
+    },
+    {
+      "id": 2,
+      "name": "Mechanical Keyboard",
+      "category": "Electronics",
+      "price": 7376,
+      "stock": 115,
+      "rating": 3.8,
+      "tags": [
+        "popular",
+        "new"
+      ],
+      "isAvailable": true
+    },
+    {
+      "id": 3,
+      "name": "USB-C Hub",
+      "category": "Electronics",
+      "price": 3880,
+      "stock": 8,
+      "rating": 3.3,
+      "tags": [
+        "eco-friendly",
+        "premium"
+      ],
+      "isAvailable": true
+    },
+    {
+      "id": 4,
+      "name": "Bluetooth Speaker",
+      "category": "Electronics",
+      "price": 3969,
+      "stock": 75,
+      "rating": 3.1,
+      "tags": [
+        "popular",
+        "premium"
+      ],
+      "isAvailable": true
+    },
+    {
+      "id": 5,
+      "name": "Webcam",
+      "category": "Electronics",
+      "price": 3949,
+      "stock": 8,
+      "rating": 4.8,
+      "tags": [
+        "sale",
+        "popular"
+      ],
+      "isAvailable": true
+    },
+    {
+      "id": 6,
+      "name": "Power Bank",
+      "category": "Electronics",
+      "price": 8622,
+      "stock": 30,
+      "rating": 3.2,
+      "tags": [
+        "bestseller",
+        "new"
+      ],
+      "isAvailable": true
+    },
+    {
+      "id": 7,
+      "name": "Python Basics",
+      "category": "Books",
+      "price": 2366,
+      "stock": 92,
+      "rating": 4.8,
+      "tags": [
+        "eco-friendly",
+        "premium"
+      ],
+      "isAvailable": true
+    },
+    {
+      "id": 8,
+      "name": "Clean Code",
+      "category": "Books",
+      "price": 7943,
+      "stock": 31,
+      "rating": 4.5,
+      "tags": [
+        "bestseller",
+        "new"
+      ],
+      "isAvailable": true
+    },
+    {
+      "id": 9,
+      "name": "Atomic Habits",
+      "category": "Books",
+      "price": 1744,
+      "stock": 12,
+      "rating": 4.1,
+      "tags": [
+        "sale",
+        "bestseller"
+      ],
+      "isAvailable": true
+    },
+    {
+      "id": 10,
+      "name": "Deep Learning",
+      "category": "Books",
+      "price": 6934,
+      "stock": 59,
+      "rating": 4.7,
+      "tags": [
+        "popular",
+        "premium"
+      ],
+      "isAvailable": true
+    },
+    {
+      "id": 11,
+      "name": "The Pragmatic Programmer",
+      "category": "Books",
+      "price": 1192,
+      "stock": 51,
+      "rating": 4.3,
+      "tags": [
+        "popular",
+        "new"
+      ],
+      "isAvailable": true
+    },
+    {
+      "id": 12,
+      "name": "API Design",
+      "category": "Books",
+      "price": 3338,
+      "stock": 24,
+      "rating": 3.8,
+      "tags": [
+        "new",
+        "bestseller"
+      ],
+      "isAvailable": true
+    },
+    {
+      "id": 13,
+      "name": "Cotton T-Shirt",
+      "category": "Clothing",
+      "price": 3205,
+      "stock": 35,
+      "rating": 3.7,
+      "tags": [
+        "popular",
+        "bestseller"
+      ],
+      "isAvailable": true
+    },
+    {
+      "id": 14,
+      "name": "Denim Jeans",
+      "category": "Clothing",
+      "price": 1803,
+      "stock": 6,
+      "rating": 4.1,
+      "tags": [
+        "eco-friendly",
+        "popular"
+      ],
+      "isAvailable": true
+    },
+    {
+      "id": 15,
+      "name": "Hoodie",
+      "category": "Clothing",
+      "price": 1727,
+      "stock": 118,
+      "rating": 4.4,
+      "tags": [
+        "new",
+        "premium"
+      ],
+      "isAvailable": true
+    },
+    {
+      "id": 16,
+      "name": "Running Jacket",
+      "category": "Clothing",
+      "price": 6857,
+      "stock": 62,
+      "rating": 3.7,
+      "tags": [
+        "bestseller",
+        "popular"
+      ],
+      "isAvailable": true
+    },
+    {
+      "id": 17,
+      "name": "Formal Shirt",
+      "category": "Clothing",
+      "price": 2896,
+      "stock": 48,
+      "rating": 2.5,
+      "tags": [
+        "bestseller",
+        "sale"
+      ],
+      "isAvailable": true
+    },
+    {
+      "id": 18,
+      "name": "Sneakers",
+      "category": "Clothing",
+      "price": 7653,
+      "stock": 36,
+      "rating": 3.6,
+      "tags": [
+        "premium",
+        "eco-friendly"
+      ],
+      "isAvailable": true
+    },
+    {
+      "id": 19,
+      "name": "Desk Lamp",
+      "category": "Home",
+      "price": 8172,
+      "stock": 19,
+      "rating": 3.0,
+      "tags": [
+        "new",
+        "popular"
+      ],
+      "isAvailable": true
+    },
+    {
+      "id": 20,
+      "name": "Water Bottle",
+      "category": "Home",
+      "price": 1197,
+      "stock": 95,
+      "rating": 3.3,
+      "tags": [
+        "popular",
+        "eco-friendly"
+      ],
+      "isAvailable": true
+    },
+    {
+      "id": 21,
+      "name": "Storage Box",
+      "category": "Home",
+      "price": 8010,
+      "stock": 64,
+      "rating": 4.8,
+      "tags": [
+        "eco-friendly",
+        "new"
+      ],
+      "isAvailable": true
+    },
+    {
+      "id": 22,
+      "name": "Coffee Mug",
+      "category": "Home",
+      "price": 1130,
+      "stock": 65,
+      "rating": 2.7,
+      "tags": [
+        "new",
+        "popular"
+      ],
+      "isAvailable": true
+    },
+    {
+      "id": 23,
+      "name": "Office Chair",
+      "category": "Home",
+      "price": 1312,
+      "stock": 86,
+      "rating": 4.7,
+      "tags": [
+        "bestseller",
+        "popular"
+      ],
+      "isAvailable": true
+    },
+    {
+      "id": 24,
+      "name": "Bedsheet Set",
+      "category": "Home",
+      "price": 4232,
+      "stock": 74,
+      "rating": 4.0,
+      "tags": [
+        "eco-friendly",
+        "popular"
+      ],
+      "isAvailable": true
+    },
+    {
+      "id": 25,
+      "name": "Yoga Mat",
+      "category": "Sports",
+      "price": 7067,
+      "stock": 84,
+      "rating": 4.0,
+      "tags": [
+        "eco-friendly",
+        "sale"
+      ],
+      "isAvailable": true
+    },
+    {
+      "id": 26,
+      "name": "Cricket Bat",
+      "category": "Sports",
+      "price": 4471,
+      "stock": 26,
+      "rating": 4.2,
+      "tags": [
+        "sale",
+        "new"
+      ],
+      "isAvailable": true
+    },
+    {
+      "id": 27,
+      "name": "Football",
+      "category": "Sports",
+      "price": 4550,
+      "stock": 50,
+      "rating": 2.8,
+      "tags": [
+        "premium",
+        "sale"
+      ],
+      "isAvailable": true
+    },
+    {
+      "id": 28,
+      "name": "Dumbbells",
+      "category": "Sports",
+      "price": 7690,
+      "stock": 40,
+      "rating": 4.8,
+      "tags": [
+        "popular",
+        "premium"
+      ],
+      "isAvailable": true
+    },
+    {
+      "id": 29,
+      "name": "Skipping Rope",
+      "category": "Sports",
+      "price": 7707,
+      "stock": 79,
+      "rating": 5.0,
+      "tags": [
+        "popular",
+        "premium"
+      ],
+      "isAvailable": true
+    },
+    {
+      "id": 30,
+      "name": "Tennis Racket",
+      "category": "Sports",
+      "price": 3691,
+      "stock": 64,
+      "rating": 3.2,
+      "tags": [
+        "sale",
+        "popular"
+      ],
+      "isAvailable": true
+    },
+    {
+      "id": 31,
+      "name": "Face Wash",
+      "category": "Beauty",
+      "price": 4201,
+      "stock": 47,
+      "rating": 3.2,
+      "tags": [
+        "bestseller",
+        "eco-friendly"
+      ],
+      "isAvailable": true
+    },
+    {
+      "id": 32,
+      "name": "Sunscreen",
+      "category": "Beauty",
+      "price": 5155,
+      "stock": 78,
+      "rating": 5.0,
+      "tags": [
+        "premium",
+        "eco-friendly"
+      ],
+      "isAvailable": true
+    },
+    {
+      "id": 33,
+      "name": "Moisturizer",
+      "category": "Beauty",
+      "price": 327,
+      "stock": 85,
+      "rating": 4.5,
+      "tags": [
+        "sale",
+        "popular"
+      ],
+      "isAvailable": true
+    },
+    {
+      "id": 34,
+      "name": "Shampoo",
+      "category": "Beauty",
+      "price": 2399,
+      "stock": 33,
+      "rating": 2.8,
+      "tags": [
+        "popular",
+        "eco-friendly"
+      ],
+      "isAvailable": true
+    },
+    {
+      "id": 35,
+      "name": "Lip Balm",
+      "category": "Beauty",
+      "price": 2745,
+      "stock": 34,
+      "rating": 3.2,
+      "tags": [
+        "new",
+        "sale"
+      ],
+      "isAvailable": true
+    },
+    {
+      "id": 36,
+      "name": "Body Lotion",
+      "category": "Beauty",
+      "price": 3534,
+      "stock": 87,
+      "rating": 4.1,
+      "tags": [
+        "sale",
+        "eco-friendly"
+      ],
+      "isAvailable": true
+    }
+  ],
+  "orders": [
+    {
+      "id": 1001,
+      "userId": 16,
+      "items": [
+        {
+          "productId": 4,
+          "quantity": 2,
+          "unitPrice": 3969
+        },
+        {
+          "productId": 6,
+          "quantity": 1,
+          "unitPrice": 8622
+        },
+        {
+          "productId": 28,
+          "quantity": 1,
+          "unitPrice": 7690
+        }
+      ],
+      "totalAmount": 24250,
+      "status": "shipped",
+      "paymentMethod": "Card",
+      "orderDate": "2026-10-15"
+    },
+    {
+      "id": 1002,
+      "userId": 9,
+      "items": [
+        {
+          "productId": 29,
+          "quantity": 3,
+          "unitPrice": 7707
+        },
+        {
+          "productId": 36,
+          "quantity": 2,
+          "unitPrice": 3534
+        }
+      ],
+      "totalAmount": 30189,
+      "status": "cancelled",
+      "paymentMethod": "UPI",
+      "orderDate": "2025-04-25"
+    },
+    {
+      "id": 1003,
+      "userId": 3,
+      "items": [
+        {
+          "productId": 35,
+          "quantity": 2,
+          "unitPrice": 2745
+        },
+        {
+          "productId": 3,
+          "quantity": 3,
+          "unitPrice": 3880
+        }
+      ],
+      "totalAmount": 17130,
+      "status": "cancelled",
+      "paymentMethod": "Card",
+      "orderDate": "2026-03-17"
+    },
+    {
+      "id": 1004,
+      "userId": 5,
+      "items": [
+        {
+          "productId": 20,
+          "quantity": 2,
+          "unitPrice": 1197
+        }
+      ],
+      "totalAmount": 2394,
+      "status": "pending",
+      "paymentMethod": "NetBanking",
+      "orderDate": "2025-08-04"
+    },
+    {
+      "id": 1005,
+      "userId": 22,
+      "items": [
+        {
+          "productId": 7,
+          "quantity": 3,
+          "unitPrice": 2366
+        },
+        {
+          "productId": 23,
+          "quantity": 2,
+          "unitPrice": 1312
+        }
+      ],
+      "totalAmount": 9722,
+      "status": "cancelled",
+      "paymentMethod": "Card",
+      "orderDate": "2025-08-31"
+    },
+    {
+      "id": 1006,
+      "userId": 28,
+      "items": [
+        {
+          "productId": 12,
+          "quantity": 1,
+          "unitPrice": 3338
+        },
+        {
+          "productId": 27,
+          "quantity": 1,
+          "unitPrice": 4550
+        }
+      ],
+      "totalAmount": 7888,
+      "status": "shipped",
+      "paymentMethod": "COD",
+      "orderDate": "2026-11-17"
+    },
+    {
+      "id": 1007,
+      "userId": 28,
+      "items": [
+        {
+          "productId": 18,
+          "quantity": 3,
+          "unitPrice": 7653
+        },
+        {
+          "productId": 11,
+          "quantity": 1,
+          "unitPrice": 1192
+        }
+      ],
+      "totalAmount": 24151,
+      "status": "delivered",
+      "paymentMethod": "UPI",
+      "orderDate": "2026-04-27"
+    },
+    {
+      "id": 1008,
+      "userId": 8,
+      "items": [
+        {
+          "productId": 30,
+          "quantity": 2,
+          "unitPrice": 3691
+        },
+        {
+          "productId": 23,
+          "quantity": 1,
+          "unitPrice": 1312
+        }
+      ],
+      "totalAmount": 8694,
+      "status": "processing",
+      "paymentMethod": "UPI",
+      "orderDate": "2026-11-07"
+    },
+    {
+      "id": 1009,
+      "userId": 7,
+      "items": [
+        {
+          "productId": 22,
+          "quantity": 3,
+          "unitPrice": 1130
+        },
+        {
+          "productId": 18,
+          "quantity": 3,
+          "unitPrice": 7653
+        },
+        {
+          "productId": 5,
+          "quantity": 2,
+          "unitPrice": 3949
+        },
+        {
+          "productId": 23,
+          "quantity": 3,
+          "unitPrice": 1312
+        }
+      ],
+      "totalAmount": 38183,
+      "status": "cancelled",
+      "paymentMethod": "NetBanking",
+      "orderDate": "2025-01-29"
+    },
+    {
+      "id": 1010,
+      "userId": 4,
+      "items": [
+        {
+          "productId": 12,
+          "quantity": 1,
+          "unitPrice": 3338
+        },
+        {
+          "productId": 17,
+          "quantity": 3,
+          "unitPrice": 2896
+        },
+        {
+          "productId": 3,
+          "quantity": 2,
+          "unitPrice": 3880
+        }
+      ],
+      "totalAmount": 19786,
+      "status": "shipped",
+      "paymentMethod": "NetBanking",
+      "orderDate": "2026-03-23"
+    },
+    {
+      "id": 1011,
+      "userId": 20,
+      "items": [
+        {
+          "productId": 25,
+          "quantity": 3,
+          "unitPrice": 7067
+        }
+      ],
+      "totalAmount": 21201,
+      "status": "processing",
+      "paymentMethod": "NetBanking",
+      "orderDate": "2025-02-15"
+    },
+    {
+      "id": 1012,
+      "userId": 23,
+      "items": [
+        {
+          "productId": 1,
+          "quantity": 2,
+          "unitPrice": 3494
+        },
+        {
+          "productId": 34,
+          "quantity": 2,
+          "unitPrice": 2399
+        },
+        {
+          "productId": 35,
+          "quantity": 1,
+          "unitPrice": 2745
+        },
+        {
+          "productId": 13,
+          "quantity": 3,
+          "unitPrice": 3205
+        }
+      ],
+      "totalAmount": 24146,
+      "status": "shipped",
+      "paymentMethod": "NetBanking",
+      "orderDate": "2026-11-11"
+    },
+    {
+      "id": 1013,
+      "userId": 28,
+      "items": [
+        {
+          "productId": 20,
+          "quantity": 3,
+          "unitPrice": 1197
+        }
+      ],
+      "totalAmount": 3591,
+      "status": "shipped",
+      "paymentMethod": "COD",
+      "orderDate": "2025-12-01"
+    },
+    {
+      "id": 1014,
+      "userId": 13,
+      "items": [
+        {
+          "productId": 36,
+          "quantity": 2,
+          "unitPrice": 3534
+        },
+        {
+          "productId": 9,
+          "quantity": 3,
+          "unitPrice": 1744
+        },
+        {
+          "productId": 13,
+          "quantity": 2,
+          "unitPrice": 3205
+        }
+      ],
+      "totalAmount": 18710,
+      "status": "processing",
+      "paymentMethod": "NetBanking",
+      "orderDate": "2026-02-20"
+    },
+    {
+      "id": 1015,
+      "userId": 18,
+      "items": [
+        {
+          "productId": 20,
+          "quantity": 2,
+          "unitPrice": 1197
+        }
+      ],
+      "totalAmount": 2394,
+      "status": "processing",
+      "paymentMethod": "COD",
+      "orderDate": "2026-08-17"
+    },
+    {
+      "id": 1016,
+      "userId": 20,
+      "items": [
+        {
+          "productId": 30,
+          "quantity": 3,
+          "unitPrice": 3691
+        },
+        {
+          "productId": 29,
+          "quantity": 2,
+          "unitPrice": 7707
+        },
+        {
+          "productId": 14,
+          "quantity": 3,
+          "unitPrice": 1803
+        }
+      ],
+      "totalAmount": 31896,
+      "status": "processing",
+      "paymentMethod": "UPI",
+      "orderDate": "2025-10-18"
+    },
+    {
+      "id": 1017,
+      "userId": 17,
+      "items": [
+        {
+          "productId": 6,
+          "quantity": 1,
+          "unitPrice": 8622
+        },
+        {
+          "productId": 16,
+          "quantity": 1,
+          "unitPrice": 6857
+        },
+        {
+          "productId": 20,
+          "quantity": 1,
+          "unitPrice": 1197
+        }
+      ],
+      "totalAmount": 16676,
+      "status": "pending",
+      "paymentMethod": "UPI",
+      "orderDate": "2025-09-08"
+    },
+    {
+      "id": 1018,
+      "userId": 16,
+      "items": [
+        {
+          "productId": 30,
+          "quantity": 2,
+          "unitPrice": 3691
+        }
+      ],
+      "totalAmount": 7382,
+      "status": "cancelled",
+      "paymentMethod": "Card",
+      "orderDate": "2026-01-29"
+    },
+    {
+      "id": 1019,
+      "userId": 16,
+      "items": [
+        {
+          "productId": 16,
+          "quantity": 2,
+          "unitPrice": 6857
+        },
+        {
+          "productId": 10,
+          "quantity": 1,
+          "unitPrice": 6934
+        },
+        {
+          "productId": 1,
+          "quantity": 1,
+          "unitPrice": 3494
+        },
+        {
+          "productId": 7,
+          "quantity": 3,
+          "unitPrice": 2366
+        }
+      ],
+      "totalAmount": 31240,
+      "status": "cancelled",
+      "paymentMethod": "COD",
+      "orderDate": "2025-02-21"
+    },
+    {
+      "id": 1020,
+      "userId": 18,
+      "items": [
+        {
+          "productId": 8,
+          "quantity": 1,
+          "unitPrice": 7943
+        },
+        {
+          "productId": 30,
+          "quantity": 2,
+          "unitPrice": 3691
+        }
+      ],
+      "totalAmount": 15325,
+      "status": "cancelled",
+      "paymentMethod": "NetBanking",
+      "orderDate": "2026-03-30"
+    },
+    {
+      "id": 1021,
+      "userId": 20,
+      "items": [
+        {
+          "productId": 36,
+          "quantity": 2,
+          "unitPrice": 3534
+        },
+        {
+          "productId": 29,
+          "quantity": 2,
+          "unitPrice": 7707
+        },
+        {
+          "productId": 11,
+          "quantity": 1,
+          "unitPrice": 1192
+        },
+        {
+          "productId": 31,
+          "quantity": 3,
+          "unitPrice": 4201
+        }
+      ],
+      "totalAmount": 36277,
+      "status": "shipped",
+      "paymentMethod": "COD",
+      "orderDate": "2026-10-04"
+    },
+    {
+      "id": 1022,
+      "userId": 8,
+      "items": [
+        {
+          "productId": 29,
+          "quantity": 1,
+          "unitPrice": 7707
+        },
+        {
+          "productId": 5,
+          "quantity": 2,
+          "unitPrice": 3949
+        },
+        {
+          "productId": 19,
+          "quantity": 2,
+          "unitPrice": 8172
+        }
+      ],
+      "totalAmount": 31949,
+      "status": "shipped",
+      "paymentMethod": "UPI",
+      "orderDate": "2025-05-22"
+    },
+    {
+      "id": 1023,
+      "userId": 5,
+      "items": [
+        {
+          "productId": 25,
+          "quantity": 3,
+          "unitPrice": 7067
+        },
+        {
+          "productId": 10,
+          "quantity": 1,
+          "unitPrice": 6934
+        }
+      ],
+      "totalAmount": 28135,
+      "status": "pending",
+      "paymentMethod": "COD",
+      "orderDate": "2026-02-22"
+    },
+    {
+      "id": 1024,
+      "userId": 11,
+      "items": [
+        {
+          "productId": 27,
+          "quantity": 3,
+          "unitPrice": 4550
+        },
+        {
+          "productId": 4,
+          "quantity": 3,
+          "unitPrice": 3969
+        },
+        {
+          "productId": 14,
+          "quantity": 1,
+          "unitPrice": 1803
+        },
+        {
+          "productId": 25,
+          "quantity": 3,
+          "unitPrice": 7067
+        }
+      ],
+      "totalAmount": 48561,
+      "status": "delivered",
+      "paymentMethod": "COD",
+      "orderDate": "2025-01-07"
+    },
+    {
+      "id": 1025,
+      "userId": 12,
+      "items": [
+        {
+          "productId": 25,
+          "quantity": 3,
+          "unitPrice": 7067
+        },
+        {
+          "productId": 27,
+          "quantity": 3,
+          "unitPrice": 4550
+        },
+        {
+          "productId": 35,
+          "quantity": 3,
+          "unitPrice": 2745
+        }
+      ],
+      "totalAmount": 43086,
+      "status": "cancelled",
+      "paymentMethod": "Card",
+      "orderDate": "2026-05-15"
+    },
+    {
+      "id": 1026,
+      "userId": 8,
+      "items": [
+        {
+          "productId": 28,
+          "quantity": 2,
+          "unitPrice": 7690
+        },
+        {
+          "productId": 32,
+          "quantity": 2,
+          "unitPrice": 5155
+        },
+        {
+          "productId": 2,
+          "quantity": 3,
+          "unitPrice": 7376
+        }
+      ],
+      "totalAmount": 47818,
+      "status": "delivered",
+      "paymentMethod": "Card",
+      "orderDate": "2026-04-24"
+    },
+    {
+      "id": 1027,
+      "userId": 30,
+      "items": [
+        {
+          "productId": 35,
+          "quantity": 2,
+          "unitPrice": 2745
+        },
+        {
+          "productId": 2,
+          "quantity": 3,
+          "unitPrice": 7376
+        }
+      ],
+      "totalAmount": 27618,
+      "status": "cancelled",
+      "paymentMethod": "UPI",
+      "orderDate": "2025-03-27"
+    },
+    {
+      "id": 1028,
+      "userId": 21,
+      "items": [
+        {
+          "productId": 9,
+          "quantity": 2,
+          "unitPrice": 1744
+        },
+        {
+          "productId": 30,
+          "quantity": 2,
+          "unitPrice": 3691
+        },
+        {
+          "productId": 12,
+          "quantity": 2,
+          "unitPrice": 3338
+        },
+        {
+          "productId": 4,
+          "quantity": 1,
+          "unitPrice": 3969
+        }
+      ],
+      "totalAmount": 21515,
+      "status": "delivered",
+      "paymentMethod": "NetBanking",
+      "orderDate": "2025-12-12"
+    },
+    {
+      "id": 1029,
+      "userId": 25,
+      "items": [
+        {
+          "productId": 18,
+          "quantity": 2,
+          "unitPrice": 7653
+        },
+        {
+          "productId": 27,
+          "quantity": 1,
+          "unitPrice": 4550
+        },
+        {
+          "productId": 17,
+          "quantity": 3,
+          "unitPrice": 2896
+        },
+        {
+          "productId": 6,
+          "quantity": 3,
+          "unitPrice": 8622
+        }
+      ],
+      "totalAmount": 54410,
+      "status": "pending",
+      "paymentMethod": "NetBanking",
+      "orderDate": "2025-08-18"
+    },
+    {
+      "id": 1030,
+      "userId": 21,
+      "items": [
+        {
+          "productId": 3,
+          "quantity": 1,
+          "unitPrice": 3880
+        }
+      ],
+      "totalAmount": 3880,
+      "status": "processing",
+      "paymentMethod": "Card",
+      "orderDate": "2025-01-21"
+    },
+    {
+      "id": 1031,
+      "userId": 20,
+      "items": [
+        {
+          "productId": 16,
+          "quantity": 2,
+          "unitPrice": 6857
+        },
+        {
+          "productId": 9,
+          "quantity": 3,
+          "unitPrice": 1744
+        }
+      ],
+      "totalAmount": 18946,
+      "status": "pending",
+      "paymentMethod": "Card",
+      "orderDate": "2026-04-22"
+    },
+    {
+      "id": 1032,
+      "userId": 23,
+      "items": [
+        {
+          "productId": 24,
+          "quantity": 1,
+          "unitPrice": 4232
+        },
+        {
+          "productId": 11,
+          "quantity": 2,
+          "unitPrice": 1192
+        },
+        {
+          "productId": 8,
+          "quantity": 1,
+          "unitPrice": 7943
+        }
+      ],
+      "totalAmount": 14559,
+      "status": "cancelled",
+      "paymentMethod": "UPI",
+      "orderDate": "2025-11-16"
+    },
+    {
+      "id": 1033,
+      "userId": 19,
+      "items": [
+        {
+          "productId": 26,
+          "quantity": 1,
+          "unitPrice": 4471
+        },
+        {
+          "productId": 13,
+          "quantity": 3,
+          "unitPrice": 3205
+        },
+        {
+          "productId": 5,
+          "quantity": 2,
+          "unitPrice": 3949
+        },
+        {
+          "productId": 16,
+          "quantity": 3,
+          "unitPrice": 6857
+        }
+      ],
+      "totalAmount": 42555,
+      "status": "cancelled",
+      "paymentMethod": "UPI",
+      "orderDate": "2026-08-03"
+    },
+    {
+      "id": 1034,
+      "userId": 26,
+      "items": [
+        {
+          "productId": 23,
+          "quantity": 3,
+          "unitPrice": 1312
+        }
+      ],
+      "totalAmount": 3936,
+      "status": "delivered",
+      "paymentMethod": "NetBanking",
+      "orderDate": "2025-03-12"
+    },
+    {
+      "id": 1035,
+      "userId": 17,
+      "items": [
+        {
+          "productId": 1,
+          "quantity": 1,
+          "unitPrice": 3494
+        },
+        {
+          "productId": 27,
+          "quantity": 2,
+          "unitPrice": 4550
+        },
+        {
+          "productId": 32,
+          "quantity": 2,
+          "unitPrice": 5155
+        }
+      ],
+      "totalAmount": 22904,
+      "status": "delivered",
+      "paymentMethod": "Card",
+      "orderDate": "2026-03-22"
+    },
+    {
+      "id": 1036,
+      "userId": 6,
+      "items": [
+        {
+          "productId": 35,
+          "quantity": 2,
+          "unitPrice": 2745
+        },
+        {
+          "productId": 31,
+          "quantity": 3,
+          "unitPrice": 4201
+        },
+        {
+          "productId": 30,
+          "quantity": 3,
+          "unitPrice": 3691
+        }
+      ],
+      "totalAmount": 29166,
+      "status": "shipped",
+      "paymentMethod": "NetBanking",
+      "orderDate": "2025-09-09"
+    },
+    {
+      "id": 1037,
+      "userId": 27,
+      "items": [
+        {
+          "productId": 18,
+          "quantity": 2,
+          "unitPrice": 7653
+        }
+      ],
+      "totalAmount": 15306,
+      "status": "processing",
+      "paymentMethod": "COD",
+      "orderDate": "2026-08-07"
+    },
+    {
+      "id": 1038,
+      "userId": 20,
+      "items": [
+        {
+          "productId": 22,
+          "quantity": 1,
+          "unitPrice": 1130
+        },
+        {
+          "productId": 2,
+          "quantity": 2,
+          "unitPrice": 7376
+        },
+        {
+          "productId": 32,
+          "quantity": 1,
+          "unitPrice": 5155
+        },
+        {
+          "productId": 21,
+          "quantity": 2,
+          "unitPrice": 8010
+        }
+      ],
+      "totalAmount": 37057,
+      "status": "shipped",
+      "paymentMethod": "NetBanking",
+      "orderDate": "2025-10-14"
+    },
+    {
+      "id": 1039,
+      "userId": 29,
+      "items": [
+        {
+          "productId": 36,
+          "quantity": 1,
+          "unitPrice": 3534
+        },
+        {
+          "productId": 1,
+          "quantity": 1,
+          "unitPrice": 3494
+        },
+        {
+          "productId": 34,
+          "quantity": 1,
+          "unitPrice": 2399
+        }
+      ],
+      "totalAmount": 9427,
+      "status": "delivered",
+      "paymentMethod": "COD",
+      "orderDate": "2026-07-23"
+    },
+    {
+      "id": 1040,
+      "userId": 25,
+      "items": [
+        {
+          "productId": 31,
+          "quantity": 2,
+          "unitPrice": 4201
+        },
+        {
+          "productId": 32,
+          "quantity": 1,
+          "unitPrice": 5155
+        }
+      ],
+      "totalAmount": 13557,
+      "status": "pending",
+      "paymentMethod": "NetBanking",
+      "orderDate": "2025-08-15"
+    },
+    {
+      "id": 1041,
+      "userId": 13,
+      "items": [
+        {
+          "productId": 20,
+          "quantity": 2,
+          "unitPrice": 1197
+        },
+        {
+          "productId": 24,
+          "quantity": 3,
+          "unitPrice": 4232
+        }
+      ],
+      "totalAmount": 15090,
+      "status": "cancelled",
+      "paymentMethod": "NetBanking",
+      "orderDate": "2026-03-12"
+    },
+    {
+      "id": 1042,
+      "userId": 24,
+      "items": [
+        {
+          "productId": 23,
+          "quantity": 2,
+          "unitPrice": 1312
+        },
+        {
+          "productId": 30,
+          "quantity": 2,
+          "unitPrice": 3691
+        },
+        {
+          "productId": 18,
+          "quantity": 1,
+          "unitPrice": 7653
+        }
+      ],
+      "totalAmount": 17659,
+      "status": "pending",
+      "paymentMethod": "Card",
+      "orderDate": "2025-11-20"
+    },
+    {
+      "id": 1043,
+      "userId": 4,
+      "items": [
+        {
+          "productId": 13,
+          "quantity": 3,
+          "unitPrice": 3205
+        },
+        {
+          "productId": 14,
+          "quantity": 2,
+          "unitPrice": 1803
+        }
+      ],
+      "totalAmount": 13221,
+      "status": "shipped",
+      "paymentMethod": "NetBanking",
+      "orderDate": "2025-04-13"
+    },
+    {
+      "id": 1044,
+      "userId": 27,
+      "items": [
+        {
+          "productId": 19,
+          "quantity": 2,
+          "unitPrice": 8172
+        },
+        {
+          "productId": 15,
+          "quantity": 1,
+          "unitPrice": 1727
+        }
+      ],
+      "totalAmount": 18071,
+      "status": "shipped",
+      "paymentMethod": "UPI",
+      "orderDate": "2026-07-01"
+    },
+    {
+      "id": 1045,
+      "userId": 5,
+      "items": [
+        {
+          "productId": 3,
+          "quantity": 2,
+          "unitPrice": 3880
+        },
+        {
+          "productId": 4,
+          "quantity": 3,
+          "unitPrice": 3969
+        },
+        {
+          "productId": 36,
+          "quantity": 1,
+          "unitPrice": 3534
+        }
+      ],
+      "totalAmount": 23201,
+      "status": "delivered",
+      "paymentMethod": "UPI",
+      "orderDate": "2025-01-13"
+    },
+    {
+      "id": 1046,
+      "userId": 19,
+      "items": [
+        {
+          "productId": 31,
+          "quantity": 1,
+          "unitPrice": 4201
+        },
+        {
+          "productId": 29,
+          "quantity": 1,
+          "unitPrice": 7707
+        },
+        {
+          "productId": 22,
+          "quantity": 2,
+          "unitPrice": 1130
+        }
+      ],
+      "totalAmount": 14168,
+      "status": "delivered",
+      "paymentMethod": "UPI",
+      "orderDate": "2025-03-08"
+    },
+    {
+      "id": 1047,
+      "userId": 13,
+      "items": [
+        {
+          "productId": 5,
+          "quantity": 1,
+          "unitPrice": 3949
+        },
+        {
+          "productId": 4,
+          "quantity": 1,
+          "unitPrice": 3969
+        },
+        {
+          "productId": 10,
+          "quantity": 1,
+          "unitPrice": 6934
+        },
+        {
+          "productId": 20,
+          "quantity": 3,
+          "unitPrice": 1197
+        }
+      ],
+      "totalAmount": 18443,
+      "status": "delivered",
+      "paymentMethod": "Card",
+      "orderDate": "2026-06-20"
+    },
+    {
+      "id": 1048,
+      "userId": 13,
+      "items": [
+        {
+          "productId": 29,
+          "quantity": 3,
+          "unitPrice": 7707
+        },
+        {
+          "productId": 20,
+          "quantity": 3,
+          "unitPrice": 1197
+        },
+        {
+          "productId": 28,
+          "quantity": 1,
+          "unitPrice": 7690
+        },
+        {
+          "productId": 4,
+          "quantity": 1,
+          "unitPrice": 3969
+        }
+      ],
+      "totalAmount": 38371,
+      "status": "processing",
+      "paymentMethod": "NetBanking",
+      "orderDate": "2026-11-08"
+    },
+    {
+      "id": 1049,
+      "userId": 3,
+      "items": [
+        {
+          "productId": 16,
+          "quantity": 3,
+          "unitPrice": 6857
+        },
+        {
+          "productId": 12,
+          "quantity": 1,
+          "unitPrice": 3338
+        }
+      ],
+      "totalAmount": 23909,
+      "status": "processing",
+      "paymentMethod": "UPI",
+      "orderDate": "2026-02-23"
+    },
+    {
+      "id": 1050,
+      "userId": 15,
+      "items": [
+        {
+          "productId": 19,
+          "quantity": 1,
+          "unitPrice": 8172
+        },
+        {
+          "productId": 3,
+          "quantity": 3,
+          "unitPrice": 3880
+        },
+        {
+          "productId": 15,
+          "quantity": 1,
+          "unitPrice": 1727
+        },
+        {
+          "productId": 30,
+          "quantity": 2,
+          "unitPrice": 3691
+        }
+      ],
+      "totalAmount": 28921,
+      "status": "cancelled",
+      "paymentMethod": "Card",
+      "orderDate": "2026-03-12"
+    },
+    {
+      "id": 1051,
+      "userId": 4,
+      "items": [
+        {
+          "productId": 10,
+          "quantity": 1,
+          "unitPrice": 6934
+        },
+        {
+          "productId": 18,
+          "quantity": 1,
+          "unitPrice": 7653
+        }
+      ],
+      "totalAmount": 14587,
+      "status": "pending",
+      "paymentMethod": "Card",
+      "orderDate": "2025-11-11"
+    },
+    {
+      "id": 1052,
+      "userId": 20,
+      "items": [
+        {
+          "productId": 29,
+          "quantity": 3,
+          "unitPrice": 7707
+        },
+        {
+          "productId": 8,
+          "quantity": 2,
+          "unitPrice": 7943
+        },
+        {
+          "productId": 30,
+          "quantity": 3,
+          "unitPrice": 3691
+        }
+      ],
+      "totalAmount": 50080,
+      "status": "delivered",
+      "paymentMethod": "NetBanking",
+      "orderDate": "2026-05-28"
+    },
+    {
+      "id": 1053,
+      "userId": 18,
+      "items": [
+        {
+          "productId": 29,
+          "quantity": 3,
+          "unitPrice": 7707
+        },
+        {
+          "productId": 6,
+          "quantity": 2,
+          "unitPrice": 8622
+        },
+        {
+          "productId": 3,
+          "quantity": 3,
+          "unitPrice": 3880
+        },
+        {
+          "productId": 28,
+          "quantity": 2,
+          "unitPrice": 7690
+        }
+      ],
+      "totalAmount": 67385,
+      "status": "pending",
+      "paymentMethod": "UPI",
+      "orderDate": "2025-08-23"
+    },
+    {
+      "id": 1054,
+      "userId": 22,
+      "items": [
+        {
+          "productId": 18,
+          "quantity": 3,
+          "unitPrice": 7653
+        }
+      ],
+      "totalAmount": 22959,
+      "status": "pending",
+      "paymentMethod": "Card",
+      "orderDate": "2026-04-27"
+    },
+    {
+      "id": 1055,
+      "userId": 17,
+      "items": [
+        {
+          "productId": 18,
+          "quantity": 1,
+          "unitPrice": 7653
+        },
+        {
+          "productId": 12,
+          "quantity": 2,
+          "unitPrice": 3338
+        },
+        {
+          "productId": 28,
+          "quantity": 2,
+          "unitPrice": 7690
+        },
+        {
+          "productId": 32,
+          "quantity": 2,
+          "unitPrice": 5155
+        }
+      ],
+      "totalAmount": 40019,
+      "status": "shipped",
+      "paymentMethod": "NetBanking",
+      "orderDate": "2026-11-18"
+    },
+    {
+      "id": 1056,
+      "userId": 4,
+      "items": [
+        {
+          "productId": 22,
+          "quantity": 3,
+          "unitPrice": 1130
+        },
+        {
+          "productId": 27,
+          "quantity": 2,
+          "unitPrice": 4550
+        }
+      ],
+      "totalAmount": 12490,
+      "status": "shipped",
+      "paymentMethod": "COD",
+      "orderDate": "2026-07-18"
+    },
+    {
+      "id": 1057,
+      "userId": 2,
+      "items": [
+        {
+          "productId": 6,
+          "quantity": 2,
+          "unitPrice": 8622
+        },
+        {
+          "productId": 21,
+          "quantity": 3,
+          "unitPrice": 8010
+        },
+        {
+          "productId": 17,
+          "quantity": 1,
+          "unitPrice": 2896
+        },
+        {
+          "productId": 8,
+          "quantity": 3,
+          "unitPrice": 7943
+        }
+      ],
+      "totalAmount": 67999,
+      "status": "cancelled",
+      "paymentMethod": "COD",
+      "orderDate": "2026-02-28"
+    },
+    {
+      "id": 1058,
+      "userId": 2,
+      "items": [
+        {
+          "productId": 34,
+          "quantity": 3,
+          "unitPrice": 2399
+        },
+        {
+          "productId": 24,
+          "quantity": 2,
+          "unitPrice": 4232
+        }
+      ],
+      "totalAmount": 15661,
+      "status": "delivered",
+      "paymentMethod": "UPI",
+      "orderDate": "2025-07-28"
+    },
+    {
+      "id": 1059,
+      "userId": 9,
+      "items": [
+        {
+          "productId": 19,
+          "quantity": 3,
+          "unitPrice": 8172
+        },
+        {
+          "productId": 29,
+          "quantity": 2,
+          "unitPrice": 7707
+        }
+      ],
+      "totalAmount": 39930,
+      "status": "pending",
+      "paymentMethod": "UPI",
+      "orderDate": "2026-10-08"
+    },
+    {
+      "id": 1060,
+      "userId": 20,
+      "items": [
+        {
+          "productId": 11,
+          "quantity": 3,
+          "unitPrice": 1192
+        },
+        {
+          "productId": 20,
+          "quantity": 1,
+          "unitPrice": 1197
+        }
+      ],
+      "totalAmount": 4773,
+      "status": "cancelled",
+      "paymentMethod": "COD",
+      "orderDate": "2025-04-06"
+    }
+  ],
+  "posts": [
+    {
+      "id": 1,
+      "userId": 8,
+      "title": "Practice API post number 1",
+      "body": "This is sample post content 1 for practicing JSON parsing, filtering, searching, and API responses.",
+      "tags": [
+        "python",
+        "coding"
+      ],
+      "views": 972,
+      "isPublished": false,
+      "createdAt": "2025-06-07"
+    },
+    {
+      "id": 2,
+      "userId": 16,
+      "title": "Practice API post number 2",
+      "body": "This is sample post content 2 for practicing JSON parsing, filtering, searching, and API responses.",
+      "tags": [
+        "technology",
+        "json"
+      ],
+      "views": 4178,
+      "isPublished": false,
+      "createdAt": "2025-10-07"
+    },
+    {
+      "id": 3,
+      "userId": 14,
+      "title": "Practice API post number 3",
+      "body": "This is sample post content 3 for practicing JSON parsing, filtering, searching, and API responses.",
+      "tags": [
+        "coding",
+        "technology"
+      ],
+      "views": 2006,
+      "isPublished": true,
+      "createdAt": "2026-07-19"
+    },
+    {
+      "id": 4,
+      "userId": 5,
+      "title": "Practice API post number 4",
+      "body": "This is sample post content 4 for practicing JSON parsing, filtering, searching, and API responses.",
+      "tags": [
+        "coding",
+        "api"
+      ],
+      "views": 4920,
+      "isPublished": false,
+      "createdAt": "2025-05-20"
+    },
+    {
+      "id": 5,
+      "userId": 28,
+      "title": "Practice API post number 5",
+      "body": "This is sample post content 5 for practicing JSON parsing, filtering, searching, and API responses.",
+      "tags": [
+        "python",
+        "json"
+      ],
+      "views": 3409,
+      "isPublished": true,
+      "createdAt": "2026-06-04"
+    },
+    {
+      "id": 6,
+      "userId": 9,
+      "title": "Practice API post number 6",
+      "body": "This is sample post content 6 for practicing JSON parsing, filtering, searching, and API responses.",
+      "tags": [
+        "python",
+        "json"
+      ],
+      "views": 2455,
+      "isPublished": false,
+      "createdAt": "2026-08-17"
+    },
+    {
+      "id": 7,
+      "userId": 22,
+      "title": "Practice API post number 7",
+      "body": "This is sample post content 7 for practicing JSON parsing, filtering, searching, and API responses.",
+      "tags": [
+        "coding",
+        "api"
+      ],
+      "views": 3668,
+      "isPublished": false,
+      "createdAt": "2026-05-11"
+    },
+    {
+      "id": 8,
+      "userId": 12,
+      "title": "Practice API post number 8",
+      "body": "This is sample post content 8 for practicing JSON parsing, filtering, searching, and API responses.",
+      "tags": [
+        "json",
+        "learning"
+      ],
+      "views": 4461,
+      "isPublished": true,
+      "createdAt": "2026-04-12"
+    },
+    {
+      "id": 9,
+      "userId": 30,
+      "title": "Practice API post number 9",
+      "body": "This is sample post content 9 for practicing JSON parsing, filtering, searching, and API responses.",
+      "tags": [
+        "json",
+        "api"
+      ],
+      "views": 1966,
+      "isPublished": false,
+      "createdAt": "2026-01-28"
+    },
+    {
+      "id": 10,
+      "userId": 8,
+      "title": "Practice API post number 10",
+      "body": "This is sample post content 10 for practicing JSON parsing, filtering, searching, and API responses.",
+      "tags": [
+        "coding",
+        "python"
+      ],
+      "views": 2616,
+      "isPublished": false,
+      "createdAt": "2026-04-30"
+    },
+    {
+      "id": 11,
+      "userId": 23,
+      "title": "Practice API post number 11",
+      "body": "This is sample post content 11 for practicing JSON parsing, filtering, searching, and API responses.",
+      "tags": [
+        "coding",
+        "technology"
+      ],
+      "views": 1256,
+      "isPublished": true,
+      "createdAt": "2025-02-07"
+    },
+    {
+      "id": 12,
+      "userId": 5,
+      "title": "Practice API post number 12",
+      "body": "This is sample post content 12 for practicing JSON parsing, filtering, searching, and API responses.",
+      "tags": [
+        "learning",
+        "technology"
+      ],
+      "views": 2729,
+      "isPublished": true,
+      "createdAt": "2026-03-27"
+    },
+    {
+      "id": 13,
+      "userId": 4,
+      "title": "Practice API post number 13",
+      "body": "This is sample post content 13 for practicing JSON parsing, filtering, searching, and API responses.",
+      "tags": [
+        "learning",
+        "coding"
+      ],
+      "views": 135,
+      "isPublished": false,
+      "createdAt": "2025-05-28"
+    },
+    {
+      "id": 14,
+      "userId": 14,
+      "title": "Practice API post number 14",
+      "body": "This is sample post content 14 for practicing JSON parsing, filtering, searching, and API responses.",
+      "tags": [
+        "technology",
+        "api"
+      ],
+      "views": 622,
+      "isPublished": true,
+      "createdAt": "2025-09-29"
+    },
+    {
+      "id": 15,
+      "userId": 11,
+      "title": "Practice API post number 15",
+      "body": "This is sample post content 15 for practicing JSON parsing, filtering, searching, and API responses.",
+      "tags": [
+        "learning",
+        "coding"
+      ],
+      "views": 667,
+      "isPublished": true,
+      "createdAt": "2026-11-22"
+    },
+    {
+      "id": 16,
+      "userId": 28,
+      "title": "Practice API post number 16",
+      "body": "This is sample post content 16 for practicing JSON parsing, filtering, searching, and API responses.",
+      "tags": [
+        "learning",
+        "coding"
+      ],
+      "views": 2604,
+      "isPublished": false,
+      "createdAt": "2026-05-15"
+    },
+    {
+      "id": 17,
+      "userId": 28,
+      "title": "Practice API post number 17",
+      "body": "This is sample post content 17 for practicing JSON parsing, filtering, searching, and API responses.",
+      "tags": [
+        "learning",
+        "python"
+      ],
+      "views": 570,
+      "isPublished": true,
+      "createdAt": "2026-10-09"
+    },
+    {
+      "id": 18,
+      "userId": 22,
+      "title": "Practice API post number 18",
+      "body": "This is sample post content 18 for practicing JSON parsing, filtering, searching, and API responses.",
+      "tags": [
+        "json",
+        "api"
+      ],
+      "views": 750,
+      "isPublished": true,
+      "createdAt": "2025-04-11"
+    },
+    {
+      "id": 19,
+      "userId": 25,
+      "title": "Practice API post number 19",
+      "body": "This is sample post content 19 for practicing JSON parsing, filtering, searching, and API responses.",
+      "tags": [
+        "technology",
+        "python"
+      ],
+      "views": 3644,
+      "isPublished": true,
+      "createdAt": "2025-11-03"
+    },
+    {
+      "id": 20,
+      "userId": 29,
+      "title": "Practice API post number 20",
+      "body": "This is sample post content 20 for practicing JSON parsing, filtering, searching, and API responses.",
+      "tags": [
+        "python",
+        "technology"
+      ],
+      "views": 2667,
+      "isPublished": true,
+      "createdAt": "2025-10-28"
+    },
+    {
+      "id": 21,
+      "userId": 12,
+      "title": "Practice API post number 21",
+      "body": "This is sample post content 21 for practicing JSON parsing, filtering, searching, and API responses.",
+      "tags": [
+        "json",
+        "coding"
+      ],
+      "views": 1202,
+      "isPublished": true,
+      "createdAt": "2026-06-28"
+    },
+    {
+      "id": 22,
+      "userId": 14,
+      "title": "Practice API post number 22",
+      "body": "This is sample post content 22 for practicing JSON parsing, filtering, searching, and API responses.",
+      "tags": [
+        "learning",
+        "api"
+      ],
+      "views": 1402,
+      "isPublished": true,
+      "createdAt": "2025-03-22"
+    },
+    {
+      "id": 23,
+      "userId": 20,
+      "title": "Practice API post number 23",
+      "body": "This is sample post content 23 for practicing JSON parsing, filtering, searching, and API responses.",
+      "tags": [
+        "coding",
+        "learning"
+      ],
+      "views": 1982,
+      "isPublished": true,
+      "createdAt": "2026-08-21"
+    },
+    {
+      "id": 24,
+      "userId": 5,
+      "title": "Practice API post number 24",
+      "body": "This is sample post content 24 for practicing JSON parsing, filtering, searching, and API responses.",
+      "tags": [
+        "api",
+        "coding"
+      ],
+      "views": 2090,
+      "isPublished": true,
+      "createdAt": "2025-09-19"
+    },
+    {
+      "id": 25,
+      "userId": 22,
+      "title": "Practice API post number 25",
+      "body": "This is sample post content 25 for practicing JSON parsing, filtering, searching, and API responses.",
+      "tags": [
+        "python",
+        "coding"
+      ],
+      "views": 2366,
+      "isPublished": false,
+      "createdAt": "2026-07-14"
+    }
+  ]
+}
